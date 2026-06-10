@@ -71,7 +71,8 @@ Through this project, I learned:
 
 ## 📷 Dashboard Preview
 
-<img width="1500" alt="Sales Performance Dashboard" src="YOUR_SCREENSHOT_LINK_HERE">
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/17ffad5f-2505-4312-9795-5c328e7c1c05" />
+
 
 ## 👩‍💻 Author
 
